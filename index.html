@@ -1,0 +1,203 @@
+<!-- Created by: https://github.com/Zaenal-AB -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Nucleus</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet" />
+    <style>
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        background-color: #f2f3f5;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .login-container {
+        display: flex;
+        flex-wrap: wrap;
+        width: 900px;
+        background: #fff;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+      }
+
+      .login-image {
+        flex: 1;
+        background: url("your-image.jpg") center/cover no-repeat;
+        position: relative;
+        color: white;
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+      }
+
+      .login-image::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.4);
+      }
+
+      .login-image * {
+        position: relative;
+        z-index: 1;
+      }
+
+      .login-image h5 {
+        font-size: 1.2rem;
+        font-weight: 600;
+      }
+
+      .login-form {
+        flex: 1;
+        padding: 60px 50px;
+      }
+
+      .login-form h3 {
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+
+      .login-form p {
+        color: #777;
+        font-size: 14px;
+      }
+
+      .form-control {
+        border-radius: 8px;
+        height: 45px;
+      }
+
+      .btn-login {
+        background: #6c5ce7;
+        border: none;
+        color: white;
+        font-weight: 600;
+        border-radius: 30px;
+        height: 45px;
+        width: 100%;
+        margin-top: 15px;
+        transition: 0.3s;
+      }
+
+      .btn-login:hover {
+        background: #5a4bd6;
+      }
+
+      .divider {
+        text-align: center;
+        margin: 20px 0;
+        color: #aaa;
+        font-size: 14px;
+      }
+
+      .google-btn {
+        border: 1px solid #ddd;
+        border-radius: 30px;
+        height: 45px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        background: #fff;
+        transition: 0.3s;
+      }
+
+      .google-btn:hover {
+        background: #f9f9f9;
+      }
+
+      @media (max-width: 768px) {
+        .login-container {
+          flex-direction: column;
+          width: 95%;
+        }
+
+        .login-image {
+          height: 250px;
+          padding: 20px;
+        }
+
+        .login-form {
+          padding: 40px 25px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="login-container">
+      <!-- Left Side -->
+      <div
+        class="login-image"
+        style="
+          background-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80');
+        ">
+        
+        <h5>“Simply all the tools that my team and I need.”</h5>
+        <p class="mb-0">
+          Karen Yue<br /><small>Director of Digital Marketing Technology</small>
+        </p>
+      </div>
+
+      <!-- Right Side -->
+      <div class="login-form">
+        <h3>Welcome back to Nucleus</h3>
+        <p>
+          Build your design system effortlessly with our powerful component
+          library.
+        </p>
+        <form>
+          <div class="mb-3">
+            <label>Email</label>
+            <input
+              type="email"
+              class="form-control"
+              placeholder="alex.jordan@gmail.com" />
+          </div>
+          <div class="mb-3">
+            <label>Password</label>
+            <input
+              type="password"
+              class="form-control"
+              placeholder="••••••••" />
+          </div>
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <a href="#" class="text-decoration-none" style="color: #6c5ce7"
+              >Forgot password?</a
+            >
+            <div class="form-check form-switch">
+              <input class="form-check-input" type="checkbox" id="remember" />
+              <label class="form-check-label" for="remember">Remember me</label>
+            </div>
+          </div>
+          <button type="submit" class="btn-login">Log in</button>
+          <div class="divider">OR</div>
+          <div class="google-btn">
+            <img
+              src="https://www.svgrepo.com/show/475656/google-color.svg"
+              alt="Google"
+              width="20" />
+            <span>Continue with Google</span>
+          </div>
+          <p class="text-center mt-4">
+            Don’t have an account?
+            <a href="#" style="color: #6c5ce7; font-weight: 600">Sign up</a>
+          </p>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
